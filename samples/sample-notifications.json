@@ -1,0 +1,652 @@
+{
+  "notifications": [
+    {
+      "id": "notif_001",
+      "service": "email",
+      "provider": "Gmail",
+      "type": "new_message",
+      "timestamp": "2026-02-04T09:15:30Z",
+      "priority": "high",
+      "title": "Meeting Reminder: Q1 Planning",
+      "body": "Your meeting starts in 15 minutes",
+      "sender": {
+        "name": "Sarah Chen",
+        "email": "sarah.chen@company.com",
+        "avatar": "https://example.com/avatars/sarah.jpg"
+      },
+      "metadata": {
+        "threadId": "thread_8472",
+        "unreadCount": 3,
+        "labels": ["work", "urgent"]
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "reply",
+          "label": "Reply"
+        },
+        {
+          "type": "archive",
+          "label": "Archive"
+        }
+      ]
+    },
+    {
+      "id": "notif_002",
+      "service": "slack",
+      "provider": "Slack",
+      "type": "direct_message",
+      "timestamp": "2026-02-04T09:22:45Z",
+      "priority": "medium",
+      "title": "Direct message from @mike_johnson",
+      "body": "Hey, can you review the PR when you get a chance?",
+      "sender": {
+        "name": "Mike Johnson",
+        "username": "mike_johnson",
+        "avatar": "https://example.com/avatars/mike.jpg"
+      },
+      "metadata": {
+        "channelId": "DM_12345",
+        "workspaceId": "T0ABC123",
+        "messageUrl": "https://workspace.slack.com/archives/DM_12345/p1234567890"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "reply",
+          "label": "Reply"
+        },
+        {
+          "type": "view",
+          "label": "View in Slack"
+        }
+      ]
+    },
+    {
+      "id": "notif_003",
+      "service": "github",
+      "provider": "GitHub",
+      "type": "pull_request",
+      "timestamp": "2026-02-04T08:45:12Z",
+      "priority": "medium",
+      "title": "Pull Request Review Requested",
+      "body": "emily_wong requested your review on PR #247: Add user authentication",
+      "sender": {
+        "name": "Emily Wong",
+        "username": "emily_wong",
+        "avatar": "https://github.com/emily_wong.png"
+      },
+      "metadata": {
+        "repository": "company/backend-api",
+        "prNumber": 247,
+        "prUrl": "https://github.com/company/backend-api/pull/247",
+        "branch": "feature/auth"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "review",
+          "label": "Review PR"
+        },
+        {
+          "type": "dismiss",
+          "label": "Dismiss"
+        }
+      ]
+    },
+    {
+      "id": "notif_004",
+      "service": "calendar",
+      "provider": "Google Calendar",
+      "type": "event_reminder",
+      "timestamp": "2026-02-04T10:00:00Z",
+      "priority": "high",
+      "title": "Event Starting Soon",
+      "body": "Team Standup starts in 10 minutes",
+      "sender": null,
+      "metadata": {
+        "eventId": "evt_9876",
+        "eventStart": "2026-02-04T10:10:00Z",
+        "eventEnd": "2026-02-04T10:30:00Z",
+        "location": "Conference Room A / Zoom",
+        "attendees": 8
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "join",
+          "label": "Join Meeting"
+        },
+        {
+          "type": "snooze",
+          "label": "Snooze"
+        }
+      ]
+    },
+    {
+      "id": "notif_005",
+      "service": "jira",
+      "provider": "Jira",
+      "type": "issue_assigned",
+      "timestamp": "2026-02-04T09:35:20Z",
+      "priority": "medium",
+      "title": "Issue Assigned to You",
+      "body": "PROJ-1523: Fix database connection timeout",
+      "sender": {
+        "name": "Alex Martinez",
+        "username": "alex.martinez",
+        "avatar": "https://example.com/avatars/alex.jpg"
+      },
+      "metadata": {
+        "issueKey": "PROJ-1523",
+        "issueType": "Bug",
+        "issueUrl": "https://company.atlassian.net/browse/PROJ-1523",
+        "project": "Backend Services",
+        "priority": "High"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "view",
+          "label": "View Issue"
+        },
+        {
+          "type": "start_work",
+          "label": "Start Work"
+        }
+      ]
+    },
+    {
+      "id": "notif_006",
+      "service": "twitter",
+      "provider": "Twitter/X",
+      "type": "mention",
+      "timestamp": "2026-02-04T09:18:33Z",
+      "priority": "low",
+      "title": "New mention",
+      "body": "@dev_guru mentioned you: \"Great article on microservices! @yourhandle\"",
+      "sender": {
+        "name": "Dev Guru",
+        "username": "dev_guru",
+        "avatar": "https://pbs.twimg.com/profile_images/dev_guru.jpg",
+        "verified": true
+      },
+      "metadata": {
+        "tweetId": "1234567890123456789",
+        "tweetUrl": "https://twitter.com/dev_guru/status/1234567890123456789",
+        "likes": 42,
+        "retweets": 8
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "reply",
+          "label": "Reply"
+        },
+        {
+          "type": "like",
+          "label": "Like"
+        }
+      ]
+    },
+    {
+      "id": "notif_007",
+      "service": "linkedin",
+      "provider": "LinkedIn",
+      "type": "connection_request",
+      "timestamp": "2026-02-04T08:12:55Z",
+      "priority": "low",
+      "title": "Connection Request",
+      "body": "Jessica Taylor wants to connect with you",
+      "sender": {
+        "name": "Jessica Taylor",
+        "title": "Senior Software Engineer at TechCorp",
+        "avatar": "https://media.licdn.com/dms/image/jessica-taylor",
+        "mutualConnections": 12
+      },
+      "metadata": {
+        "profileUrl": "https://linkedin.com/in/jessica-taylor",
+        "message": "Hi! I saw your post about system design and would love to connect."
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "accept",
+          "label": "Accept"
+        },
+        {
+          "type": "ignore",
+          "label": "Ignore"
+        }
+      ]
+    },
+    {
+      "id": "notif_008",
+      "service": "discord",
+      "provider": "Discord",
+      "type": "message",
+      "timestamp": "2026-02-04T09:42:18Z",
+      "priority": "medium",
+      "title": "#general - Java Developers",
+      "body": "@everyone Weekly code review session starts in 30 minutes!",
+      "sender": {
+        "name": "ModBot",
+        "username": "modbot#1234",
+        "avatar": "https://cdn.discordapp.com/avatars/modbot.png",
+        "role": "Moderator"
+      },
+      "metadata": {
+        "serverId": "987654321",
+        "serverName": "Java Developers",
+        "channelId": "123456789",
+        "channelName": "general",
+        "messageUrl": "https://discord.com/channels/987654321/123456789/555555555"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "view",
+          "label": "View Message"
+        },
+        {
+          "type": "mute",
+          "label": "Mute Channel"
+        }
+      ]
+    },
+    {
+      "id": "notif_009",
+      "service": "aws",
+      "provider": "AWS CloudWatch",
+      "type": "alert",
+      "timestamp": "2026-02-04T09:50:03Z",
+      "priority": "critical",
+      "title": "CloudWatch Alarm: High CPU Usage",
+      "body": "CPU utilization exceeded 90% threshold on prod-server-01",
+      "sender": null,
+      "metadata": {
+        "alarmName": "HighCPUUtilization-prod-server-01",
+        "region": "us-east-1",
+        "resource": "i-0abc123def456",
+        "metric": "CPUUtilization",
+        "threshold": 90,
+        "currentValue": 94.5,
+        "duration": "5 minutes"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "view_dashboard",
+          "label": "View Dashboard"
+        },
+        {
+          "type": "acknowledge",
+          "label": "Acknowledge"
+        }
+      ]
+    },
+    {
+      "id": "notif_010",
+      "service": "stripe",
+      "provider": "Stripe",
+      "type": "payment_received",
+      "timestamp": "2026-02-04T09:05:47Z",
+      "priority": "medium",
+      "title": "Payment Received",
+      "body": "You received a payment of $499.00 from Acme Corp",
+      "sender": {
+        "name": "Acme Corp",
+        "email": "billing@acmecorp.com"
+      },
+      "metadata": {
+        "paymentId": "pi_3AbCdEfGhIjKlMnO",
+        "amount": 49900,
+        "currency": "USD",
+        "customer": "cus_AbCdEfGh123",
+        "invoiceUrl": "https://dashboard.stripe.com/invoices/in_1234567890"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "view_payment",
+          "label": "View Payment"
+        },
+        {
+          "type": "download_receipt",
+          "label": "Download Receipt"
+        }
+      ]
+    },
+    {
+      "id": "notif_011",
+      "service": "docker",
+      "provider": "Docker Hub",
+      "type": "build_complete",
+      "timestamp": "2026-02-04T09:28:15Z",
+      "priority": "low",
+      "title": "Build Completed",
+      "body": "Image myapp:v2.1.0 built successfully",
+      "sender": null,
+      "metadata": {
+        "repository": "company/myapp",
+        "tag": "v2.1.0",
+        "buildId": "build_789456",
+        "duration": "3m 42s",
+        "status": "success"
+      },
+      "actionable": false,
+      "actions": []
+    },
+    {
+      "id": "notif_012",
+      "service": "confluence",
+      "provider": "Confluence",
+      "type": "page_comment",
+      "timestamp": "2026-02-04T08:55:30Z",
+      "priority": "low",
+      "title": "New Comment on Your Page",
+      "body": "David Kim commented on 'API Documentation v2'",
+      "sender": {
+        "name": "David Kim",
+        "username": "david.kim",
+        "avatar": "https://example.com/avatars/david.jpg"
+      },
+      "metadata": {
+        "pageId": "page_456789",
+        "pageTitle": "API Documentation v2",
+        "pageUrl": "https://company.atlassian.net/wiki/spaces/DOCS/pages/456789",
+        "comment": "Should we add rate limiting info here?"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "reply",
+          "label": "Reply"
+        },
+        {
+          "type": "view_page",
+          "label": "View Page"
+        }
+      ]
+    },
+    {
+      "id": "notif_013",
+      "service": "sentry",
+      "provider": "Sentry",
+      "type": "error",
+      "timestamp": "2026-02-04T09:47:52Z",
+      "priority": "high",
+      "title": "New Error: NullPointerException",
+      "body": "20 new occurrences in the last 10 minutes",
+      "sender": null,
+      "metadata": {
+        "issueId": "BACKEND-892",
+        "project": "backend-api",
+        "environment": "production",
+        "errorType": "NullPointerException",
+        "occurrences": 20,
+        "affectedUsers": 8,
+        "issueUrl": "https://sentry.io/organizations/company/issues/892/"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "view_issue",
+          "label": "View Issue"
+        },
+        {
+          "type": "resolve",
+          "label": "Mark as Resolved"
+        }
+      ]
+    },
+    {
+      "id": "notif_014",
+      "service": "zoom",
+      "provider": "Zoom",
+      "type": "meeting_starting",
+      "timestamp": "2026-02-04T10:05:00Z",
+      "priority": "high",
+      "title": "Meeting Starting",
+      "body": "All Hands Meeting is starting now",
+      "sender": {
+        "name": "Jennifer Adams",
+        "email": "jennifer.adams@company.com"
+      },
+      "metadata": {
+        "meetingId": "123-456-789",
+        "meetingUrl": "https://zoom.us/j/123456789",
+        "passcode": "abc123",
+        "topic": "Q1 All Hands Meeting",
+        "participants": 45
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "join",
+          "label": "Join Meeting"
+        },
+        {
+          "type": "dismiss",
+          "label": "Dismiss"
+        }
+      ]
+    },
+    {
+      "id": "notif_015",
+      "service": "trello",
+      "provider": "Trello",
+      "type": "card_moved",
+      "timestamp": "2026-02-04T09:12:40Z",
+      "priority": "low",
+      "title": "Card Moved",
+      "body": "Rachel moved 'Implement OAuth' to Done",
+      "sender": {
+        "name": "Rachel Green",
+        "username": "rachelgreen",
+        "avatar": "https://trello-avatars.s3.amazonaws.com/rachel.jpg"
+      },
+      "metadata": {
+        "boardId": "board_abc123",
+        "boardName": "Sprint 23",
+        "cardId": "card_xyz789",
+        "cardName": "Implement OAuth",
+        "fromList": "In Progress",
+        "toList": "Done",
+        "cardUrl": "https://trello.com/c/xyz789"
+      },
+      "actionable": false,
+      "actions": []
+    },
+    {
+      "id": "notif_016",
+      "service": "datadog",
+      "provider": "Datadog",
+      "type": "monitor_alert",
+      "timestamp": "2026-02-04T09:55:22Z",
+      "priority": "critical",
+      "title": "Monitor Alert: API Response Time",
+      "body": "API response time exceeded 2000ms threshold",
+      "sender": null,
+      "metadata": {
+        "monitorId": "mon_12345",
+        "monitorName": "API Latency Monitor",
+        "threshold": 2000,
+        "currentValue": 3450,
+        "service": "api-gateway",
+        "environment": "production",
+        "dashboardUrl": "https://app.datadoghq.com/monitors/12345"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "view_dashboard",
+          "label": "View Dashboard"
+        },
+        {
+          "type": "mute",
+          "label": "Mute 1 hour"
+        }
+      ]
+    },
+    {
+      "id": "notif_017",
+      "service": "figma",
+      "provider": "Figma",
+      "type": "comment",
+      "timestamp": "2026-02-04T08:33:15Z",
+      "priority": "low",
+      "title": "New Comment on Design",
+      "body": "Nina left a comment on 'Mobile App Redesign'",
+      "sender": {
+        "name": "Nina Patel",
+        "username": "nina.patel",
+        "avatar": "https://s3.amazonaws.com/figma-avatars/nina.jpg"
+      },
+      "metadata": {
+        "fileId": "file_abc123xyz",
+        "fileName": "Mobile App Redesign",
+        "commentUrl": "https://www.figma.com/file/abc123xyz/Mobile-App-Redesign?node-id=12:34",
+        "comment": "Love the new color scheme! Can we make the buttons slightly larger?"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "reply",
+          "label": "Reply"
+        },
+        {
+          "type": "view",
+          "label": "View in Figma"
+        }
+      ]
+    },
+    {
+      "id": "notif_018",
+      "service": "jenkins",
+      "provider": "Jenkins",
+      "type": "build_failed",
+      "timestamp": "2026-02-04T09:38:44Z",
+      "priority": "high",
+      "title": "Build Failed",
+      "body": "backend-api » develop #247 failed",
+      "sender": null,
+      "metadata": {
+        "jobName": "backend-api",
+        "branch": "develop",
+        "buildNumber": 247,
+        "buildUrl": "https://jenkins.company.com/job/backend-api/247/",
+        "failureStage": "Tests",
+        "duration": "4m 12s",
+        "triggeredBy": "SCM change"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "view_logs",
+          "label": "View Logs"
+        },
+        {
+          "type": "rebuild",
+          "label": "Rebuild"
+        }
+      ]
+    },
+    {
+      "id": "notif_019",
+      "service": "stackoverflow",
+      "provider": "Stack Overflow",
+      "type": "answer",
+      "timestamp": "2026-02-04T08:48:20Z",
+      "priority": "low",
+      "title": "New Answer to Your Question",
+      "body": "Someone answered 'How to implement JWT in Spring Boot?'",
+      "sender": {
+        "name": "codewizard99",
+        "reputation": 15234,
+        "avatar": "https://www.gravatar.com/avatar/codewizard99"
+      },
+      "metadata": {
+        "questionId": "78901234",
+        "questionTitle": "How to implement JWT in Spring Boot?",
+        "questionUrl": "https://stackoverflow.com/questions/78901234",
+        "answerId": "78901235",
+        "upvotes": 3,
+        "accepted": false
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "view",
+          "label": "View Answer"
+        },
+        {
+          "type": "accept",
+          "label": "Accept Answer"
+        }
+      ]
+    },
+    {
+      "id": "notif_020",
+      "service": "pagerduty",
+      "provider": "PagerDuty",
+      "type": "incident",
+      "timestamp": "2026-02-04T09:59:10Z",
+      "priority": "critical",
+      "title": "Incident Triggered",
+      "body": "Database connection pool exhausted - Prod",
+      "sender": null,
+      "metadata": {
+        "incidentId": "INC-8472",
+        "incidentNumber": 8472,
+        "service": "Database Service",
+        "urgency": "high",
+        "status": "triggered",
+        "assignedTo": "primary-oncall",
+        "incidentUrl": "https://company.pagerduty.com/incidents/INC-8472"
+      },
+      "actionable": true,
+      "actions": [
+        {
+          "type": "acknowledge",
+          "label": "Acknowledge"
+        },
+        {
+          "type": "resolve",
+          "label": "Resolve"
+        },
+        {
+          "type": "escalate",
+          "label": "Escalate"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-02-04T10:00:00Z",
+    "totalNotifications": 20,
+    "services": [
+      "email",
+      "slack",
+      "github",
+      "calendar",
+      "jira",
+      "twitter",
+      "linkedin",
+      "discord",
+      "aws",
+      "stripe",
+      "docker",
+      "confluence",
+      "sentry",
+      "zoom",
+      "trello",
+      "datadog",
+      "figma",
+      "jenkins",
+      "stackoverflow",
+      "pagerduty"
+    ]
+  }
+}
